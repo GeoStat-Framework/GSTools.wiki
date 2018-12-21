@@ -1,4 +1,4 @@
-# GeoStatTools
+# Info
 GSTools is part of the GeoStat-Framework, a Python Framework for geostatistical application. GSTools is a library providing geostatistical tools like random field generation, variogram estimation and covariance models.
 
 ## GSTools Links
